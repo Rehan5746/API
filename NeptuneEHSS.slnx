@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="NeptuneEHSS.Application/NeptuneEHSS.Application.csproj" />
+  <Project Path="NeptuneEHSS.Domain/NeptuneEHSS.Domain.csproj" />
+  <Project Path="NeptuneEHSS.Infrastructure/NeptuneEHSS.Infrastructure.csproj" />
+  <Project Path="NeptuneEHSS.UnitTest/NeptuneEHSS.Test.csproj" />
+  <Project Path="NeptuneEHSS.WebApi/NeptuneEHSS.WebApi.csproj" />
+</Solution>

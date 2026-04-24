@@ -18,7 +18,6 @@ public class IncidentsController(IIncidentService incidentService) : ControllerB
     }
 
     [HttpGet]
-    [ProducesResponseType(StatusCodes.Status200OK, Type = typeof(IEnumerable<IncidentResponseDto>))]
     public async Task<IActionResult> GetAllIncidents()
     {
         var incidents = await incidentService.GetAllIncidentsAsync();
